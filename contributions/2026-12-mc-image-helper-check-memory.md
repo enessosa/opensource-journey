@@ -23,4 +23,6 @@ I used AI assistance for parts of the code and tests, and guided and reviewed th
 
 ## Learned
 
-<!-- TODO (Enes): 1-3 points in your own words -->
+- How to use regex groups to split a value into its number and unit
+- How subcommands are structured in an existing CLI tool
+- To question whether each step is necessary or can be combined with another

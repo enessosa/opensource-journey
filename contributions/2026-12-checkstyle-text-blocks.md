@@ -16,4 +16,8 @@ I had converted only `testMax()` and `testInnerClass()`. The maintainer asked me
 
 ## Learned
 
-<!-- TODO (Enes): 1-3 points in your own words -->
+This was my first open source contribution. The change itself was small, so I mainly learned how the process works:
+
+- Read the issue carefully: I misread the scope at first and changed less than the maintainer expected.
+- Check the project's conventions before opening a PR: my first PR title was wrong.
+- Know what each review button does: I accidentally requested a re-review.
