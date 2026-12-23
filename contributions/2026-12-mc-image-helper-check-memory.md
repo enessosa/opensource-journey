@@ -19,6 +19,7 @@ I used AI assistance for parts of the code and tests, and guided and reviewed th
 - **Configurable tolerance:** The memory to leave outside the heap became an option, `--memory-tolerance`, with 512M as the default.
 - **Portability:** The tool should also work on Windows and macOS. I used the JVM's `OperatingSystemMXBean`, which needs no extra library. I could not test it on those systems.
 - **Parsing:** I now extract the number and unit through regex groups instead of trimming the last character.
+- **Tests:** The tests managed their own log appender. They now use the project's existing `TestLoggingAppender.captureLogs` helper. I also separated running the command from the assertions to make them easier to read.
 - **Open question:** The maintainer asked whether a built-in way or library could do the parsing. I suggested Logback's `FileSize` as an alternative and explained its limits.
 
 ## Learned
@@ -26,3 +27,4 @@ I used AI assistance for parts of the code and tests, and guided and reviewed th
 - How to use regex groups to split a value into its number and unit
 - How subcommands are structured in an existing CLI tool
 - To question whether each step is necessary or can be combined with another
+- To check how the project already solves something, such as shared test helpers, before building my own
