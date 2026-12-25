@@ -1,6 +1,6 @@
 # mc-image-helper: Add `check-memory` subcommand
 
-**PR:** [#988](https://github.com/itzg/mc-image-helper/pull/988) · **Issue:** [#805](https://github.com/itzg/mc-image-helper/issues/805) · **Status:** In review
+**PR:** [#988](https://github.com/itzg/mc-image-helper/pull/988) · **Issue:** [#805](https://github.com/itzg/mc-image-helper/issues/805) · **Status:** Merged on 2026-12-23
 
 ## Problem
 
@@ -20,7 +20,8 @@ I used AI assistance for parts of the code and tests, and guided and reviewed th
 - **Portability:** The tool should also work on Windows and macOS. I used the JVM's `OperatingSystemMXBean`, which needs no extra library. I could not test it on those systems.
 - **Parsing:** I now extract the number and unit through regex groups instead of trimming the last character.
 - **Tests:** The tests managed their own log appender. They now use the project's existing `TestLoggingAppender.captureLogs` helper. I also separated running the command from the assertions to make them easier to read.
-- **Open question:** The maintainer asked whether a built-in way or library could do the parsing. I suggested Logback's `FileSize` as an alternative and explained its limits.
+- **Parsing library:** The maintainer asked whether a built-in way or library could do the parsing. I suggested Logback's `FileSize` as an alternative and explained its limits. The PR was merged with my own parsing.
+- **Outcome:** The maintainer approved the PR after three rounds of changes and released the command in version 1.84.0.
 
 ## Learned
 
